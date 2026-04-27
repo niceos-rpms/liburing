@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "liburing-2.11.tar.gz",
+      "gost12": "a4ef7c8f8dd063c171a6c6b6287cbb30e78a51c5d705fd9452f73b559a2a44e4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "liburing-2.11.tar.gz",
+      "remote_url": "https://brick.kernel.dk/snaps/liburing-2.11.tar.gz",
+      "sha256": "bf48e2fed10aa8ad4554f12cb2febc7d5b885bc51b1928f8793cce01c8ea8dcf",
+      "size": 429823,
+      "token": "https://brick.kernel.dk/snaps/liburing-2.11.tar.gz",
+      "wanted": "liburing-2.11.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "liburing",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.11-1",
+    "name": "liburing",
+    "release": "1",
+    "version": "2.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "liburing.spec",
+    "gost12": "f0c5541db4cceaff2ba7e4ac631429ea6a1030e86a0a64cfda614fa9c36bbf9e",
+    "preprocessed_sha256": "4eede135b5c5245c9467a5da972dd31fdb823284626d30a27d53d64393a5f4ae",
+    "sha256": "3d5916c4e765be5e02c16a02ceb29f9b6b0596d3bf483527962581c64f494a43"
+  }
+}

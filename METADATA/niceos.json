@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:liburing:liburing:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "liburing(x86-64) = 2.11-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/liburing@2.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "bbd38a94693bd951edda826ea459f51f7ec547420c63249531c9f3a6862c4a0c",
+  "metadata_format": 2,
+  "package_dir": "liburing",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/liburing.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "liburing-2.11.tar.gz",
+        "gost12": "a4ef7c8f8dd063c171a6c6b6287cbb30e78a51c5d705fd9452f73b559a2a44e4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "liburing-2.11.tar.gz",
+        "remote_url": "https://brick.kernel.dk/snaps/liburing-2.11.tar.gz",
+        "sha256": "bf48e2fed10aa8ad4554f12cb2febc7d5b885bc51b1928f8793cce01c8ea8dcf",
+        "size": 429823,
+        "token": "https://brick.kernel.dk/snaps/liburing-2.11.tar.gz",
+        "wanted": "liburing-2.11.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.11-1",
+    "gost12": "f0c5541db4cceaff2ba7e4ac631429ea6a1030e86a0a64cfda614fa9c36bbf9e",
+    "license": "(GPL-2.0-only WITH Linux-syscall-note OR MIT) AND (LGPL-2.0-or-later OR MIT)",
+    "name_tag": "liburing",
+    "preprocessed_sha256": "4eede135b5c5245c9467a5da972dd31fdb823284626d30a27d53d64393a5f4ae",
+    "release": "1",
+    "sha256": "3d5916c4e765be5e02c16a02ceb29f9b6b0596d3bf483527962581c64f494a43",
+    "summary": "Library for asynchronous I/O using io_uring",
+    "url": "https://git.kernel.dk/cgit/liburing/",
+    "version": "2.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "brick.kernel.dk",
+      "git.kernel.dk"
+    ]
+  }
+}

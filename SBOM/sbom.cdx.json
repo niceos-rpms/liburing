@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.dk/cgit/liburing/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-2.0-only WITH Linux-syscall-note OR MIT) AND (LGPL-2.0-or-later OR MIT)"
+          }
+        }
+      ],
+      "name": "liburing",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liburing"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3d5916c4e765be5e02c16a02ceb29f9b6b0596d3bf483527962581c64f494a43"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bbd38a94693bd951edda826ea459f51f7ec547420c63249531c9f3a6862c4a0c"
+        }
+      ],
+      "purl": "pkg:rpm/liburing@2.11-1",
+      "type": "library",
+      "version": "2.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf48e2fed10aa8ad4554f12cb2febc7d5b885bc51b1928f8793cce01c8ea8dcf"
+        }
+      ],
+      "name": "liburing-2.11.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://brick.kernel.dk/snaps/liburing-2.11.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "liburing-2.11.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.dk/cgit/liburing/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-2.0-only WITH Linux-syscall-note OR MIT) AND (LGPL-2.0-or-later OR MIT)"
+          }
+        }
+      ],
+      "name": "liburing",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liburing"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3d5916c4e765be5e02c16a02ceb29f9b6b0596d3bf483527962581c64f494a43"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bbd38a94693bd951edda826ea459f51f7ec547420c63249531c9f3a6862c4a0c"
+        }
+      ],
+      "purl": "pkg:rpm/liburing@2.11-1",
+      "type": "library",
+      "version": "2.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
